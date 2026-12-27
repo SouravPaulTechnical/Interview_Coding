@@ -41,6 +41,13 @@ Each problem has a Java implementation in `src/` and a matching prompt in [`src/
 | 23 | Plus one to a digit array | Arrays, carry propagation | [Prompt](src/Questions/Problem23.md) | [Problem23.java](src/Problem23.java) |
 | 24 | Single number | Bit manipulation, XOR, frequency counting | [Prompt](src/Questions/Problem24.md) | [Problem24.java](src/Problem24.java) |
 | 25 | Contains duplicate | Arrays, `HashSet`, duplicate detection | [Prompt](src/Questions/Problem25.md) | [Problem25.java](src/Problem25.java) |
+| 26 | Longest common prefix | Strings, character comparison, prefix scan | [Prompt](src/Questions/Problem26.md) | [Problem26.java](src/Problem26.java) |
+| 27 | First unique character in a string | Character frequencies, arrays, maps | [Prompt](src/Questions/Problem27.md) | [Problem27.java](src/Problem27.java) |
+| 28 | Reverse vowels of a string | Strings, character filtering, reversal | [Prompt](src/Questions/Problem28.md) | [Problem28.java](src/Problem28.java) |
+| 29 | Fizz Buzz | Loops, divisibility, lists | [Prompt](src/Questions/Problem29.md) | [Problem29.java](src/Problem29.java) |
+| 30 | Find the difference | Strings, character frequencies, maps | [Prompt](src/Questions/Problem30.md) | [Problem30.java](src/Problem30.java) |
+| 31 | Add strings | Decimal digits, numeric conversion, `long` arithmetic | [Prompt](src/Questions/Problem31.md) | [Problem31.java](src/Problem31.java) |
+| 32 | Buddy strings | Strings, character frequencies, swapping | [Prompt](src/Questions/Problem32.md) | [Problem32.java](src/Problem32.java) |
 
 ## Requirements
 
@@ -76,12 +83,12 @@ Most classes include a `main` method. Some read input from the terminal; others 
 
 ```text
 src/
-├── Problem1.java ... Problem25.java   # Standalone Java solutions
+├── Problem1.java ... Problem32.java   # Standalone Java solutions
 └── Questions/
-    └── Problem1.md ... Problem25.md   # Matching prompts and examples
+    └── Problem1.md ... Problem32.md   # Matching prompts and examples
 ```
 
-The numbered prompt and solution files are paired by number. Problem 24 includes both an XOR solution with constant extra space and a frequency-map alternative. Problem 25 uses a `HashSet` to detect repeated values. A few prompts retain their original interview or practice wording, so use the corresponding Java source to see the implemented version of the exercise.
+The numbered prompt and solution files are paired by number. Problem 24 includes both an XOR solution with constant extra space and a frequency-map alternative. Problem 25 uses a `HashSet` to detect repeated values. Problems 26–32 cover common string and collection exercises, including prefix matching, character frequencies, vowel reversal, Fizz Buzz, string addition, and a one-swap comparison. A few prompts retain their original interview or practice wording, so use the corresponding Java source to see the implemented version of the exercise.
 
 ## Practice tips
 
